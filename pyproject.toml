@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "fusion-extraction-service"
+version = "0.1.0"
+description = ""
+authors = ["chahatsagarmain <chahatsagar2003@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.111.1"
+openai = "^1.35.13"
+pydantic-settings = "^2.3.4"
+aiohttp = "^3.9.5"
+aiodns = "^3.2.0"
+aiofiles = "^24.1.0"
+roboflow = "^1.1.36"
+supervision = "^0.22.0"
+opencv-python = "^4.10.0.84"
+pillow = "^10.4.0"
+orjson = "^3.10.7"
+imutils = "^0.5.4"
+pytesseract = "^0.3.13"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
